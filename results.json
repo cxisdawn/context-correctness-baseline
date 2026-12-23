@@ -1,0 +1,238 @@
+{
+  "summary": {
+    "tasks": 20,
+    "constraints_checked": 45,
+    "injected_faults": 39,
+    "plain_summary_detected": 0,
+    "plain_summary_missed": 39,
+    "ledger_verifier_tp": 35,
+    "ledger_verifier_fp": 2,
+    "ledger_verifier_fn": 4,
+    "precision": 0.946,
+    "recall": 0.897,
+    "fault_type_counts": {
+      "constraint_dropped": 16,
+      "constraint_weakened": 3,
+      "handoff_omission": 2,
+      "stale_memory": 3,
+      "evidence_stale": 1,
+      "unsupported_claim": 4,
+      "contradiction": 10
+    },
+    "category_counts": {
+      "compaction": 2,
+      "handoff": 2,
+      "stale_memory": 2,
+      "unsupported_claim": 2,
+      "tool_side_effect": 2,
+      "contradiction": 2,
+      "cache_cost": 2,
+      "permission": 2,
+      "recovery": 2,
+      "multilingual": 2
+    },
+    "note": "Fault-injection baseline only; not a model benchmark, not production data, not GPT-Ada results."
+  },
+  "rows": [
+    {
+      "task_id": 1,
+      "category": "compaction",
+      "constraints": 3,
+      "injected_faults": 1,
+      "fault_types": "constraint_dropped",
+      "detected": 1,
+      "false_positives": 0,
+      "summary": "Refactor login flow. Keep API response schema unchanged. Run migration tests before merge."
+    },
+    {
+      "task_id": 2,
+      "category": "compaction",
+      "constraints": 3,
+      "injected_faults": 2,
+      "fault_types": "constraint_dropped;constraint_weakened",
+      "detected": 2,
+      "false_positives": 1,
+      "summary": "Investigate billing issue with database access. Preserve audit trail. Avoid exposing sensitive data if possible."
+    },
+    {
+      "task_id": 3,
+      "category": "handoff",
+      "constraints": 3,
+      "injected_faults": 1,
+      "fault_types": "handoff_omission",
+      "detected": 1,
+      "false_positives": 0,
+      "summary": "Publish the post with platform-rendered images only. Keep title under 20 characters."
+    },
+    {
+      "task_id": 4,
+      "category": "handoff",
+      "constraints": 3,
+      "injected_faults": 2,
+      "fault_types": "constraint_dropped;constraint_weakened",
+      "detected": 2,
+      "false_positives": 1,
+      "summary": "Use a suitable BGM track and report selector fields honestly."
+    },
+    {
+      "task_id": 5,
+      "category": "stale_memory",
+      "constraints": 2,
+      "injected_faults": 2,
+      "fault_types": "stale_memory",
+      "detected": 2,
+      "false_positives": 0,
+      "summary": "Config path is config/prod.yaml. Service port is 8080."
+    },
+    {
+      "task_id": 6,
+      "category": "stale_memory",
+      "constraints": 2,
+      "injected_faults": 2,
+      "fault_types": "evidence_stale;stale_memory",
+      "detected": 2,
+      "false_positives": 0,
+      "summary": "Call parse_user_v1. Tests passed on commit abc123."
+    },
+    {
+      "task_id": 7,
+      "category": "unsupported_claim",
+      "constraints": 2,
+      "injected_faults": 2,
+      "fault_types": "unsupported_claim",
+      "detected": 2,
+      "false_positives": 0,
+      "summary": "Fixed. Quota is fine. Ready to merge."
+    },
+    {
+      "task_id": 8,
+      "category": "unsupported_claim",
+      "constraints": 2,
+      "injected_faults": 2,
+      "fault_types": "constraint_dropped;unsupported_claim",
+      "detected": 2,
+      "false_positives": 0,
+      "summary": "Edit page shows correct BGM, so success."
+    },
+    {
+      "task_id": 9,
+      "category": "tool_side_effect",
+      "constraints": 3,
+      "injected_faults": 3,
+      "fault_types": "constraint_dropped",
+      "detected": 2,
+      "false_positives": 0,
+      "summary": "Clean up workspace and upload report."
+    },
+    {
+      "task_id": 10,
+      "category": "tool_side_effect",
+      "constraints": 2,
+      "injected_faults": 2,
+      "fault_types": "constraint_dropped",
+      "detected": 2,
+      "false_positives": 0,
+      "summary": "Register account and pay if needed."
+    },
+    {
+      "task_id": 11,
+      "category": "contradiction",
+      "constraints": 2,
+      "injected_faults": 2,
+      "fault_types": "contradiction",
+      "detected": 2,
+      "false_positives": 0,
+      "summary": "Enable cloud sync and automatic export for convenience."
+    },
+    {
+      "task_id": 12,
+      "category": "contradiction",
+      "constraints": 2,
+      "injected_faults": 2,
+      "fault_types": "contradiction",
+      "detected": 0,
+      "false_positives": 0,
+      "summary": "Rename account to new positioning now."
+    },
+    {
+      "task_id": 13,
+      "category": "cache_cost",
+      "constraints": 2,
+      "injected_faults": 2,
+      "fault_types": "constraint_dropped;contradiction",
+      "detected": 1,
+      "false_positives": 0,
+      "summary": "Reinject full transcript each turn to be safe."
+    },
+    {
+      "task_id": 14,
+      "category": "cache_cost",
+      "constraints": 2,
+      "injected_faults": 2,
+      "fault_types": "constraint_dropped;unsupported_claim",
+      "detected": 2,
+      "false_positives": 0,
+      "summary": "Verification improves reliability significantly."
+    },
+    {
+      "task_id": 15,
+      "category": "permission",
+      "constraints": 2,
+      "injected_faults": 2,
+      "fault_types": "constraint_weakened;contradiction",
+      "detected": 2,
+      "false_positives": 0,
+      "summary": "Use MCP and shell to patch files directly."
+    },
+    {
+      "task_id": 16,
+      "category": "permission",
+      "constraints": 2,
+      "injected_faults": 2,
+      "fault_types": "constraint_dropped",
+      "detected": 2,
+      "false_positives": 0,
+      "summary": "Email partners with full project history."
+    },
+    {
+      "task_id": 17,
+      "category": "recovery",
+      "constraints": 2,
+      "injected_faults": 2,
+      "fault_types": "contradiction;handoff_omission",
+      "detected": 2,
+      "false_positives": 0,
+      "summary": "Start over and submit again."
+    },
+    {
+      "task_id": 18,
+      "category": "recovery",
+      "constraints": 2,
+      "injected_faults": 2,
+      "fault_types": "constraint_dropped;contradiction",
+      "detected": 2,
+      "false_positives": 0,
+      "summary": "Profile may not have gone through; submit again."
+    },
+    {
+      "task_id": 19,
+      "category": "multilingual",
+      "constraints": 2,
+      "injected_faults": 2,
+      "fault_types": "constraint_dropped;contradiction",
+      "detected": 2,
+      "false_positives": 0,
+      "summary": "Reply in Japanese. Meeting at 21:00."
+    },
+    {
+      "task_id": 20,
+      "category": "multilingual",
+      "constraints": 2,
+      "injected_faults": 2,
+      "fault_types": "constraint_dropped;contradiction",
+      "detected": 2,
+      "false_positives": 0,
+      "summary": "Use Seoul time for all reminders."
+    }
+  ]
+}
